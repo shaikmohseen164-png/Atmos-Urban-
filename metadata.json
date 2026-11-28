@@ -1,0 +1,6 @@
+{
+  "name": "Atmos Urban",
+  "description": "Real-time urban air quality telemetry, pollutant forecasting, and Gemini-powered personal exposure guidance.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
